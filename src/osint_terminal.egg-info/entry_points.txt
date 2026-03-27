@@ -1,0 +1,2 @@
+[console_scripts]
+osint-terminal = osint_terminal.cli:app
